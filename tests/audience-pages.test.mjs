@@ -34,10 +34,9 @@ test("built audience pages retain SEO and breadcrumbs without discussion CTAs", 
     assert.match(html, new RegExp(`rel="canonical" href="https://lviloisto.fi/${slug}/"`));
     assert.match(html, /property="og:title"/);
     assert.match(html, /aria-label="Murupolku"/);
-    const working = html.split('id="toimintatapa"')[1].split("</section>")[0];
-    for (const href of ["/lvi-tyot/", "/lvi-urakointi/"]) {
-      assert.equal(working.includes(`href="${href}"`), slug !== "arvoasunnot");
-    }
+    const main = html.match(/<main\b[\s\S]*?<\/main>/)?.[0];
+    assert.ok(main);
+    assert.doesNotMatch(main, /href="\/lvi-(?:tyot|urakointi)\//);
     content.extraSections.forEach((section, index) => {
       const visible = Boolean(section.title.trim() && section.body.some((paragraph) => paragraph.trim()));
       const markup = html.split(`id="lisaosio-${index + 1}"`)[1]?.split("</section>")[0];
@@ -83,6 +82,7 @@ test("homepage links and every header expose the four real audience routes", () 
     const footer = html.match(/<footer\b[\s\S]*?<\/footer>/)?.[0];
     assert.ok(footer);
     assert.doesNotMatch(header + footer, /href="\/tietoa-meista\//);
+    assert.doesNotMatch(footer, /href="\/lvi-(?:tyot|urakointi)\//);
     for (const slug of slugs) assert.match(header, new RegExp(`href="/${slug}/"`));
   }
 });
