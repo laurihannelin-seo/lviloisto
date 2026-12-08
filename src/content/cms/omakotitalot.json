@@ -6,9 +6,65 @@
     { "title": "", "body": [""] }
   ],
   "noindex": true,
-  "seo": { "title": "Omakotitalojen LVI-palvelut | LVI-Loisto", "description": "LVI-Loiston palvelut omakotitaloihin. Tutustu palveluihin ja keskustele kohteestasi." },
-  "hero": { "title": "Omakotitalot", "intro": "[Kirjoita lyhyt esittely LVI-Loiston palveluista omakotitaloihin.]", "image": "/images/home/uudisrakennukset-villat.jpeg", "imageAlt": "Viimeistelty kodinhoito- ja märkätila yksityiskohteessa" },
-  "introSection": { "title": "LVI-ratkaisut omakotitaloihin", "body": ["[Kuvaa asiakkaan tarpeet, kohteen erityispiirteet ja se, miten LVI-Loisto auttaa.]", "[Täydennä lyhyesti toteutuksen laajuutta ja asiakkaalle olennaisia asioita.]"] },
-  "services": { "title": "Mitä tarjoamme", "intro": "[Esittele tähän kohderyhmään sopivat palvelut lyhyesti.]", "items": [{ "title": "[Palvelu 1]", "text": "[Lyhyt kuvaus palvelusta ja sen hyödystä.]" }, { "title": "[Palvelu 2]", "text": "[Lyhyt kuvaus palvelusta ja sen hyödystä.]" }, { "title": "[Palvelu 3]", "text": "[Lyhyt kuvaus palvelusta ja sen hyödystä.]" }, { "title": "[Palvelu 4]", "text": "[Lyhyt kuvaus palvelusta ja sen hyödystä.]" }] },
-  "working": { "title": "Näin työskentelemme kohteessasi", "body": ["[Kerro yhteydenotosta, kartoituksesta ja toteutuksen suunnittelusta.]", "[Kuvaa, miten työ sovitetaan kohteen arkeen ja muihin työvaiheisiin.]"] }
+  "seo": {
+    "title": "Omakotitalojen LVI-palvelut | LVI-Loisto",
+    "description": "LVI-työt omakotitaloihin Helsingissä ja Uudellamaalla. Putki-, lämmitys- ja ilmanvaihtotyöt uudisrakennuksiin ja saneerattaviin koteihin."
+  },
+  "hero": {
+    "title": "Omakotitalot",
+    "intro": "Toteutamme omakotitalojen LVI-töitä Helsingissä ja Uudellamaalla. Voimme hoitaa uuden kodin LVI-kokonaisuuden, uusia vanhaa talotekniikkaa tai tehdä yksittäisen asennuksen.",
+    "image": "/images/home/uudisrakennukset-villat.jpeg",
+    "imageAlt": "Kullanvärinen hana, pesuallas ja puiset hyllyt kodinhoitotilassa"
+  },
+  "introSection": {
+    "title": "LVI-ratkaisut omakotitaloihin",
+    "body": [
+      "Uutta kotia rakennettaessa käyttövesi, viemäröinti, lämmitys ja ilmanvaihto suunnitellaan osaksi rakennusta. Toteutamme sovitut LVI-asennukset ja sovitamme putkien ja laitteiden paikat yhteen rakenteiden sekä muiden työvaiheiden kanssa.",
+      "Vanhassa kodissa työn laajuus voi vaihdella hanan vaihdosta käyttövesiputkiston tai lämmitysjärjestelmän uusimiseen. Käymme läpi, mitä nykyisistä järjestelmistä voidaan hyödyntää ja miten työ kannattaa ajoittaa, jos talossa asutaan remontin aikana."
+    ]
+  },
+  "introPhoto": {
+    "image": "/images/lvi-tyot/kylpyhuone-kohde.webp",
+    "imageAlt": "Vaalea marmorikylpyhuone, jossa on kylpyamme ja puinen allaskaappi"
+  },
+  "services": {
+    "title": "Omakotitalojen LVI-palvelut",
+    "items": [
+      {
+        "title": "Uudisrakennuksen LVI-urakka",
+        "text": "Toteutamme käyttövesi-, viemäri-, lämmitys- ja ilmanvaihtojärjestelmät osana uuden kodin rakentamista. Urakan laajuus sovitaan kohteen suunnitelmien ja tilaajan tarpeiden mukaan."
+      },
+      {
+        "title": "Käyttövesiputket ja viemärit",
+        "text": "Asennamme ja uusimme käyttövesiputkistoja ja viemäreitä. Olemassa olevassa talossa huomioimme putkien reitit, rakenteet ja mahdolliset muut remonttityöt."
+      },
+      {
+        "title": "Lämmitys ja lattialämmitys",
+        "text": "Asennamme ja saneeraamme vesikiertoista lattialämmitystä, patteriverkostoja ja muita lämmitysverkostoja. Toteutamme myös maalämpö- ja ilma-vesilämpöpumppuratkaisuja."
+      },
+      {
+        "title": "Ilmanvaihto",
+        "text": "Asennamme ja uusimme ilmanvaihtokoneita ja kanavistoja sekä teemme ilmavirtojen mittauksia ja säätöjä. Toteutus sovitetaan rakennuksen tiloihin ja nykyisiin järjestelmiin."
+      },
+      {
+        "title": "Vesikalusteiden asennukset",
+        "text": "Asennamme ja vaihdamme hanoja, suihkuja ja WC-istuimia. Kiinnitämme huomiota siihen, että kalusteet ja niiden liitännät sopivat keittiön tai kylpyhuoneen muihin ratkaisuihin."
+      },
+      {
+        "title": "Saneerauksen LVI-muutostyöt",
+        "text": "Toteutamme putki-, lämmitys- ja ilmanvaihtotöitä osana kodin peruskorjausta. Sovimme työvaiheet sen mukaan, mitä talossa uusitaan ja mitä rakenteita säilytetään."
+      }
+    ]
+  },
+  "referencePhoto": {
+    "image": "/images/lvi-tyot/vesikalusteet-kohde.webp",
+    "imageAlt": "Kullanvärinen hana ja valkoinen pesuallas kivitasolla"
+  },
+  "working": {
+    "title": "Miten omakotitalon LVI-työ etenee?",
+    "body": [
+      "Käymme kanssasi läpi, mitä kotona rakennetaan, uusitaan tai korjataan. Rakennus- ja LVI-suunnitelmat auttavat työn arvioinnissa. Saneerauksessa katsomme myös, miten nykyiset putket ja laitteet vaikuttavat toteutukseen.",
+      "Sovimme työn laajuuden ja aikataulun ennen asennuksia. Laajemmissa hankkeissa sovitamme työt yhteen muun rakentamisen kanssa ja teemme sovitut tarkistukset ja mittaukset ennen luovutusta."
+    ]
+  }
 }

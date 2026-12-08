@@ -17,4 +17,4 @@ export function getStaticPaths() {
 const isPremiumHomes = Astro.params.audience === "arvoasunnot";
 ---
 
-<AudiencePage label={Astro.props.label} content={Astro.props.content} wideIntro={isPremiumHomes} showServiceLinks={!isPremiumHomes} />
+<AudiencePage label={Astro.props.label} content={Astro.props.content} showServiceLinks={!isPremiumHomes} />

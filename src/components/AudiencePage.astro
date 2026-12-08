@@ -8,7 +8,6 @@ type SectionPhoto = { image: string; imageAlt: string };
 
 interface Props {
   label: string;
-  wideIntro?: boolean;
   showServiceLinks?: boolean;
   content: {
     noindex: boolean;
@@ -16,14 +15,14 @@ interface Props {
     hero: { title: string; intro: string; image: string; imageAlt: string };
     introSection: { title: string; body: string[] };
     introPhoto?: SectionPhoto;
-    services: { title: string; intro: string; items: { title: string; text: string }[] };
+    services: { title: string; intro?: string; items: { title: string; text: string }[] };
     referencePhoto?: SectionPhoto;
     working: { title: string; body: string[] };
     extraSections?: { title: string; body: string[] }[];
   };
 }
 
-const { content, label, wideIntro, showServiceLinks = true } = Astro.props;
+const { content, label, showServiceLinks = true } = Astro.props;
 const sectionPhotoSizes = "(max-width: 1568px) 100vw, 1440px";
 ---
 
@@ -41,7 +40,7 @@ const sectionPhotoSizes = "(max-width: 1568px) 100vw, 1440px";
   </section>
   <div class="service-content-page">
     <ServiceContentSection id="palvelu" title={content.introSection.title}>
-      <div class:list={["service-prose", { "service-prose--wide": wideIntro }]}>
+      <div class="service-prose service-prose--wide">
         {content.introSection.body.map((paragraph) => <p>{paragraph}</p>)}
       </div>
       {content.introPhoto?.image && (

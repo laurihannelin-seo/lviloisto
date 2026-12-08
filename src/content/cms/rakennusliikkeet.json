@@ -6,9 +6,57 @@
     { "title": "", "body": [""] }
   ],
   "noindex": true,
-  "seo": { "title": "LVI-kumppani rakennusliikkeille | LVI-Loisto", "description": "LVI-Loiston palvelut rakennusliikkeille. Tutustu palveluihin ja keskustele kohteestasi." },
-  "hero": { "title": "Rakennusliikkeet", "intro": "[Kirjoita lyhyt esittely LVI-Loiston palveluista rakennusliikkeille.]", "image": "/images/lvi-tyot/uudisrakentamisen-putkiasennukset.webp", "imageAlt": "Putkiasennuksia ja jakotukki rakenteilla olevassa kohteessa" },
-  "introSection": { "title": "LVI-kumppani rakennusliikkeille", "body": ["[Kuvaa asiakkaan tarpeet, kohteen erityispiirteet ja se, miten LVI-Loisto auttaa.]", "[Täydennä lyhyesti toteutuksen laajuutta ja asiakkaalle olennaisia asioita.]"] },
-  "services": { "title": "Mitä tarjoamme", "intro": "[Esittele tähän kohderyhmään sopivat palvelut lyhyesti.]", "items": [{ "title": "[Palvelu 1]", "text": "[Lyhyt kuvaus palvelusta ja sen hyödystä.]" }, { "title": "[Palvelu 2]", "text": "[Lyhyt kuvaus palvelusta ja sen hyödystä.]" }, { "title": "[Palvelu 3]", "text": "[Lyhyt kuvaus palvelusta ja sen hyödystä.]" }, { "title": "[Palvelu 4]", "text": "[Lyhyt kuvaus palvelusta ja sen hyödystä.]" }] },
-  "working": { "title": "Näin työskentelemme kohteessasi", "body": ["[Kerro yhteydenotosta, kartoituksesta ja toteutuksen suunnittelusta.]", "[Kuvaa, miten työ sovitetaan kohteen arkeen ja muihin työvaiheisiin.]"] }
+  "seo": {
+    "title": "LVI-kumppani rakennusliikkeille | LVI-Loisto",
+    "description": "LVI-urakat ja osaurakat rakennusliikkeille Helsingissä ja Uudellamaalla. Toteutamme uudis- ja saneerauskohteiden sovitut LVI-työt."
+  },
+  "hero": {
+    "title": "Rakennusliikkeet",
+    "intro": "Toimimme rakennusliikkeiden ja rakennuttajien LVI-kumppanina uudis- ja saneerauskohteissa. Toteutamme sovitun LVI-kokonaisuuden tai osaurakan osana muuta rakentamista.",
+    "image": "/images/lvi-tyot/spa-suihkuratkaisut.webp",
+    "imageAlt": "Viimeistelty spa-tila, jossa on kullanväriset suihkut, kylpyamme ja sauna"
+  },
+  "introSection": {
+    "title": "LVI-kumppani rakennusliikkeille",
+    "body": [
+      "LVI-asennukset liittyvät työmaalla rakenteisiin, muihin taloteknisiin järjestelmiin ja useiden urakoitsijoiden työhön. Käymme suunnitelmat ja urakkarajat läpi ennen asennuksia, jotta putkireitit, laitteiden sijoittelu ja asennusjärjestys ovat selvillä ajoissa.",
+      "Toimimme hankkeen mukaan pää- tai aliurakoitsijana. Toteutamme töitä asunto- ja kiinteistökohteissa Helsingissä ja Uudellamaalla. Sovimme vastuunjaon ja työn laajuuden rakennusliikkeen tai rakennuttajan kanssa kohteen tarpeiden mukaan."
+    ]
+  },
+  "introPhoto": {
+    "image": "/images/home/about-imgl1779.jpg",
+    "imageAlt": "Vaalea kylpyhuone, jossa on tumma allastaso ja puurimakatto"
+  },
+  "services": {
+    "title": "LVI-urakat uudis- ja saneerauskohteisiin",
+    "items": [
+      {
+        "title": "Uudisrakentamisen LVI-kokonaisuudet",
+        "text": "Toteutamme käyttövesi-, viemäri-, lämmitys- ja ilmanvaihtojärjestelmiä omakoti-, rivi- ja kerrostalokohteisiin sekä suurempiin yksityiskiinteistöihin. Asennukset etenevät työmaan sovitussa järjestyksessä."
+      },
+      {
+        "title": "Saneeraus ja peruskorjaus",
+        "text": "Uusimme putkistoja, lämmitysverkostoja ja ilmanvaihtoa olemassa oleviin rakennuksiin. Asennusreitit ja työvaiheet sovitetaan säilytettäviin rakenteisiin ja muuhun saneeraukseen."
+      },
+      {
+        "title": "Rajatut LVI-osaurakat",
+        "text": "Voimme vastata erikseen sovituista putki-, lämmitys- tai ilmanvaihtotöistä osana laajempaa hanketta. Käymme läpi urakkarajat ja sen, miten työ liittyy muihin urakoihin."
+      },
+      {
+        "title": "Mittaukset ja käyttöönotto",
+        "text": "Teemme toteutukseen kuuluvat tarkistukset, mittaukset ja säädöt ennen luovutusta. Käyttöönoton laajuus määräytyy kohteen suunnitelmien ja sovitun urakan mukaan."
+      }
+    ]
+  },
+  "referencePhoto": {
+    "image": "/images/home/quality-imgl1757.jpg",
+    "imageAlt": "Kullanväriset hanat ja tummaan kivitasoon upotetut pesualtaat"
+  },
+  "working": {
+    "title": "Yhteistyö työmaalla",
+    "body": [
+      "Käymme tilaajan ja suunnittelijoiden kanssa läpi toteutukseen vaikuttavat suunnitelmat ja työvaiheet. Jos tilantarve, rakenteet tai muiden järjestelmien reitit edellyttävät muutoksia, nostamme ne esiin ennen kyseistä asennusta.",
+      "Pidämme työn aikana yhteyttä tilaajaan ja muihin urakoitsijoihin. Jos suunnitelma tai työjärjestys muuttuu, sovimme yhdessä, miten muutos huomioidaan LVI-asennuksissa."
+    ]
+  }
 }
