@@ -26,6 +26,8 @@ components:
         label: Tekstikappaleet
         type: text
         list: { min: 1, max: 4 }
+      - { name: linkLabel, label: Linkin teksti, type: string }
+      - { name: linkHref, label: Linkin osoite, type: string }
 
   contact_profile:
     type: object

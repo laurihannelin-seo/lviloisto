@@ -40,7 +40,12 @@ test("built audience pages retain SEO and breadcrumbs without discussion CTAs", 
     }
     content.extraSections.forEach((section, index) => {
       const visible = Boolean(section.title.trim() && section.body.some((paragraph) => paragraph.trim()));
-      assert.equal(html.includes(`id="lisaosio-${index + 1}"`), visible);
+      const markup = html.split(`id="lisaosio-${index + 1}"`)[1]?.split("</section>")[0];
+      assert.equal(Boolean(markup), visible);
+      if (visible && section.linkLabel && section.linkHref) {
+        assert.ok(markup.includes(`href="${section.linkHref}"`));
+        assert.ok(markup.includes(section.linkLabel));
+      }
     });
     assert.doesNotMatch(html, /audience-hero-contact|audience-final-contact|audience-contact-heading|Keskustele kohteestasi/);
   }

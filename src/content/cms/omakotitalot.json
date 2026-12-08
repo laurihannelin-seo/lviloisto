@@ -1,6 +1,14 @@
 {
   "extraSections": [
-    { "title": "", "body": [""] },
+    {
+      "title": "Kotitalousvähennys LVI-töistä",
+      "body": [
+        "Voit saada kotitalousvähennystä, kun teetät kodissasi tai vapaa-ajan asunnossasi vähennykseen oikeuttavia LVI-töitä osana kunnossapitoa tai perusparannusta.",
+        "Vähennys lasketaan laskulla eritellystä työn osuudesta. Tarvikkeet, matkakulut ja uudisrakentamisen LVI-työt jäävät vähennyksen ulkopuolelle."
+      ],
+      "linkLabel": "Katso kotitalousvähennyksen ehdot Verohallinnon sivuilta",
+      "linkHref": "https://www.vero.fi/henkiloasiakkaat/vahennykset/kotitalousvahennys/mista-toista-vahennyksen-saa/"
+    },
     { "title": "", "body": [""] },
     { "title": "", "body": [""] },
     { "title": "", "body": [""] }
